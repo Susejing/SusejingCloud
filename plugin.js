@@ -1,4 +1,3 @@
-/* ============================================================
    SusejingCloud 1.0.0 «Tu nube en Kino»
    Plugin privado de Susejing: conecta Kino con el Servidor de
    Susejing (Node en su PC) y muestra sus carpetas: navegación,
@@ -8,7 +7,7 @@
    ============================================================ */
 'use strict';
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 const sinBarra = function (u) { return String(u || '').replace(/\/+$/, ''); };
 const base = function () { return sinBarra(kino.config.get('server') || ''); };
